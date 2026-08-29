@@ -71,6 +71,18 @@ namespace ass3
             //applydiscount(prices);
             //Console.WriteLine(prices[0]);
             #endregion
+            #region Q7
+            //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+            //Call it and print pages afterward. How is the result different from question 5 ?
+
+            //static void addbounspages(ref int pages)
+            //{
+            //    pages += 50;
+            //}
+            //int pages = 400;
+            //addbounspages(ref pages);
+            //Console.WriteLine(pages);
+            #endregion
 
         }
     }
