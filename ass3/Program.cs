@@ -146,6 +146,19 @@ namespace ass3
             //}
             //printbookinfo(pages: 600, title: "clean code");
             #endregion
+            #region Q12
+            // Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+            //   Call it with three book titles.
+
+            //static void printalltitles(params string[]titles)
+            ////{
+            ////    foreach(string title in titles)
+            ////    {
+            ////        Console.WriteLine(title);
+            ////    }
+            ////}
+            //  //printalltitles("clean code", "refactoring", "updated","no title");
+            #endregion
         }
     }
 
