@@ -101,7 +101,7 @@ namespace ass3
             /*
             Write a method bool TryGetPrice(string title, out double price) that returns true and sets
             price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it and
-            print the price if foundWrite a method PrintBookInfo(string title, int pages = 300) where pages is optional.Callit once with only a title, and once passing both a title and pages.
+            print the price if found
 
              //static bool trytogetprices(string title,out double prices)
         //{
@@ -122,7 +122,19 @@ namespace ass3
             // Console.WriteLine(prices);
             */
             #endregion
+            #region Q10
+            // Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Callit once with only a title, and once passing both a title and pages.
 
+            //static void printbookinfo(string title,int pages=400)
+            //{
+            //    Console.WriteLine($"the title of the book:{title}");
+            //    Console.WriteLine($"the number of pages:{pages}");
+            //}
+            //printbookinfo("clean code");
+            //printbookinfo("clean code", 600);
+
+            #endregion
         }
+    }
 
     }
