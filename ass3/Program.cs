@@ -1,4 +1,6 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+﻿using System.ComponentModel;
+using System.Runtime.Intrinsics.X86;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace ass3
 {
@@ -42,6 +44,19 @@ namespace ass3
             //{
             //    Console.WriteLine("Book title:" + title);
             //}
+            //printbooktitle("clean code");
+            #endregion
+            #region Q5
+            //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+            //int pages = 400; and print pages afterward. What do you expect to see, and why?
+
+            //static void addbounspages(int pages)
+            //{
+            //    pages += 50;
+            //}
+            //int pages = 400;
+            //addbounspages(pages);
+            //Console.WriteLine(pages);
             #endregion
         }
     }
