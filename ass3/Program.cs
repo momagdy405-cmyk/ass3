@@ -1,13 +1,15 @@
 ﻿using System.ComponentModel;
+using System.Reflection;
 using System.Runtime.Intrinsics.X86;
+using static System.Net.Mime.MediaTypeNames;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace ass3
 {
-   
+
     internal class Program
     {
-        
+
         static void Main(string[] args)
         {
             #region Q1
@@ -95,7 +97,32 @@ namespace ass3
             //replacearray(ref prices);
             //Console.WriteLine(prices.Length);
             #endregion
+            #region Q9
+            /*
+            Write a method bool TryGetPrice(string title, out double price) that returns true and sets
+            price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it and
+            print the price if foundWrite a method PrintBookInfo(string title, int pages = 300) where pages is optional.Callit once with only a title, and once passing both a title and pages.
+
+             //static bool trytogetprices(string title,out double prices)
+        //{
+        //    if (title == "clean code")
+        //    {
+        //        prices = 25.5;
+        //        return true;
+        //    }
+        //    else
+        //    {
+        //        prices = 0;
+        //        return false;
+        //    }
+        //}
+             // double prices;
+            //bool gettingprices= trytogetprices("clean code", out prices);
+            // Console.WriteLine(gettingprices);
+            // Console.WriteLine(prices);
+            */
+            #endregion
 
         }
+
     }
-}
