@@ -58,6 +58,20 @@ namespace ass3
             //addbounspages(pages);
             //Console.WriteLine(pages);
             #endregion
+            #region Q6
+            // Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].Call it
+            //with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to
+            //see, and why?
+
+            //static void applydiscount(double[] prices)
+            //{
+            //    prices[0] -= 5;
+            //}
+            //double[] prices = [25.5, 40.0];
+            //applydiscount(prices);
+            //Console.WriteLine(prices[0]);
+            #endregion
+
         }
     }
 }
