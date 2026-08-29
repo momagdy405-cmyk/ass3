@@ -134,6 +134,18 @@ namespace ass3
             //printbookinfo("clean code", 600);
 
             #endregion
+            #region Q11
+            // 
+            //Using the PrintBookInfo method from the question above, call it by naming the
+            //parameters, passing pages before title.
+
+            //static void printbookinfo(int pages, string title)
+            //{
+            //    Console.WriteLine($"the title of the book:{title}");
+            //    Console.WriteLine($"the number of pages:{pages}");
+            //}
+            //printbookinfo(pages: 600, title: "clean code");
+            #endregion
         }
     }
 
